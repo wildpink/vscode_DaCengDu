@@ -1,0 +1,82 @@
+// 通用样式
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: $spacing-lg;
+}
+
+.page-header {
+  margin-bottom: $spacing-lg;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #303133;
+  margin: 0 0 $spacing-md 0;
+}
+
+// 卡片样式
+.card {
+  background: #fff;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  padding: $spacing-lg;
+  margin-bottom: $spacing-lg;
+}
+
+// 按钮间距
+.btn-group {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+// 表格样式
+.table-wrapper {
+  background: #fff;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  padding: $spacing-lg;
+}
+
+// 表单样式
+.form-wrapper {
+  background: #fff;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  padding: $spacing-lg;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+// 统计卡片
+.stat-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: $spacing-lg;
+  border-radius: $border-radius;
+  text-align: center;
+
+  &.success {
+    background: linear-gradient(135deg, #67C23A 0%, #85ce61 100%);
+  }
+
+  &.warning {
+    background: linear-gradient(135deg, #E6A23C 0%, #f0c78a 100%);
+  }
+
+  &.danger {
+    background: linear-gradient(135deg, #F56C6C 0%, #f89898 100%);
+  }
+
+  .stat-value {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: $spacing-sm;
+  }
+
+  .stat-label {
+    font-size: 14px;
+    opacity: 0.9;
+  }
+}
